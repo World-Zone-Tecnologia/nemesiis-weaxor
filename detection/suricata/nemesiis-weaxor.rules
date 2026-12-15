@@ -1,0 +1,64 @@
+# NemesIIS (CVE-2026-142748) and Weaxor ransomware: network detection rules
+# World Zone, 2026-12. Suricata 7 syntax. Local SID range 1427481 to 1427499.
+#
+# HTTP rules need cleartext HTTP or HTTPS decrypted before inspection (reverse proxy,
+# WAF or TLS inspection with the server certificate). Set $HTTP_SERVERS to the
+# published IIS servers. The rules read the raw URI (http.uri.raw): the exploit URI breaks
+# URI normalization, and the normalized buffer (http.uri) comes out empty for most exploit
+# requests. Percent-encoded forms are covered by the pcre alternatives.
+
+# --- Inbound: exploitation of CVE-2026-142748 ---
+
+# Any "/.../" segment. IIS, HTTP.sys and ASP.NET treat it as a file name and the legacy
+# .NET path normalizer treats it as a traversal. Covers exploit and fingerprint probes.
+alert http $EXTERNAL_NET any -> $HTTP_SERVERS any (msg:"WZ NemesIIS CVE-2026-142748 triple-dot path segment"; flow:established,to_server; http.uri.raw; content:"/.../"; reference:cve,2026-142748; classtype:web-application-attack; sid:1427481; rev:1;)
+alert http $EXTERNAL_NET any -> $HTTP_SERVERS any (msg:"WZ NemesIIS CVE-2026-142748 percent-encoded triple-dot path segment"; flow:established,to_server; http.uri.raw; content:"%2e"; nocase; pcre:"/\/(?:\.|%2e){3}(?:\/|%2f)/i"; reference:cve,2026-142748; classtype:web-application-attack; sid:1427495; rev:1;)
+
+# Triple-dot traversal reaching a page under C:\Windows\WinSxS.
+alert http $EXTERNAL_NET any -> $HTTP_SERVERS any (msg:"WZ NemesIIS CVE-2026-142748 traversal into WinSxS"; flow:established,to_server; http.uri.raw; content:"/.../"; content:"winsxs"; nocase; distance:0; flowbits:set,wz.nemesiis; reference:cve,2026-142748; classtype:web-application-attack; sid:1427482; rev:1;)
+
+# VB.NET code carried in the path between "#If P=0" and "#Const P=1".
+alert http $EXTERNAL_NET any -> $HTTP_SERVERS any (msg:"WZ NemesIIS CVE-2026-142748 VB.NET payload in URI"; flow:established,to_server; http.uri.raw; content:"If"; nocase; pcre:"/(?:#|%23)If(?:\s|\+|%20)+P(?:\s|\+|%20)*(?:=|%3d)(?:\s|\+|%20)*0.+(?:#|%23)Const(?:\s|\+|%20)+P/si"; flowbits:set,wz.nemesiis; reference:cve,2026-142748; classtype:web-application-attack; sid:1427483; rev:1;)
+
+# Exploit request that also carries the second-stage payload in a custom header
+# (X-P: .NET assembly in base64, X-D: file content, X-Cmd: command line).
+alert http $EXTERNAL_NET any -> $HTTP_SERVERS any (msg:"WZ NemesIIS CVE-2026-142748 exploit with payload header"; flow:established,to_server; http.uri.raw; content:"/.../"; http.header_names; pcre:"/\r\n(X-P|X-D|X-Cmd)\r\n/i"; reference:cve,2026-142748; classtype:web-application-attack; sid:1427484; rev:1;)
+
+# User-Agent of public NemesIIS tools.
+alert http $EXTERNAL_NET any -> $HTTP_SERVERS any (msg:"WZ NemesIIS tooling User-Agent"; flow:established,to_server; http.user_agent; pcre:"/nemesiis|cve-2026-142748/i"; reference:cve,2026-142748; classtype:attempted-recon; sid:1427485; rev:1;)
+
+# --- Server response: probable execution ---
+
+# Response on a connection that carried an exploit request with a path into WinSxS or
+# VB.NET code (flowbit set by 1427482 or 1427483). Fingerprint probes do not set it. On keep-alive connections a later request on the same connection also matches.
+# Exploit request answered 200. Outside sites that rewrite every URL to a fixed page,
+# this means the code compiled and ran.
+alert http $HTTP_SERVERS any -> $EXTERNAL_NET any (msg:"WZ NemesIIS CVE-2026-142748 exploit answered 200, probable execution"; flow:established,to_client; flowbits:isset,wz.nemesiis; http.stat_code; content:"200"; reference:cve,2026-142748; classtype:successful-admin; sid:1427486; rev:1;)
+
+# Exploit request answered 500. The code can run before the error: in the analysed case a
+# webshell was written by a request answered 500.
+alert http $HTTP_SERVERS any -> $EXTERNAL_NET any (msg:"WZ NemesIIS CVE-2026-142748 exploit answered 500, code may have run"; flow:established,to_client; flowbits:isset,wz.nemesiis; http.stat_code; content:"500"; reference:cve,2026-142748; classtype:web-application-attack; sid:1427487; rev:1;)
+
+# Execution markers written by the tools into the response body.
+alert http $HTTP_SERVERS any -> $EXTERNAL_NET any (msg:"WZ NemesIIS execution marker in response body"; flow:established,to_client; http.response_body; content:"NEMESIIS-"; nocase; pcre:"/NEMESIIS-(RCE|END)/i"; reference:cve,2026-142748; classtype:successful-admin; sid:1427488; rev:1;)
+
+# --- Outbound: post-exploitation observed in the case ---
+
+# Weaxor credential and data upload.
+alert http $HTTP_SERVERS any -> $EXTERNAL_NET any (msg:"WZ Weaxor upload to biweax.php"; flow:established,to_server; http.method; content:"POST"; http.uri; content:"/biweax.php"; nocase; endswith; classtype:trojan-activity; sid:1427489; rev:1;)
+
+# Server reaching the public Monero pool used by the XMRig kit.
+alert tls $HTTP_SERVERS any -> $EXTERNAL_NET any (msg:"WZ server TLS to supportxmr Monero pool"; flow:established,to_server; tls.sni; content:"supportxmr.com"; nocase; endswith; classtype:coin-mining; sid:1427490; rev:1;)
+alert dns $HTTP_SERVERS any -> any any (msg:"WZ server resolves supportxmr Monero pool"; dns.query; content:"supportxmr.com"; nocase; endswith; classtype:coin-mining; sid:1427491; rev:1;)
+
+# XMRig stratum login in cleartext.
+alert tcp $HTTP_SERVERS any -> $EXTERNAL_NET any (msg:"WZ XMRig stratum login from server"; flow:established,to_server; content:"|22|method|22 3a 22|login|22|"; content:"XMRig"; nocase; classtype:coin-mining; sid:1427492; rev:1;)
+
+# Server reaching public Ethereum RPC endpoints used by the Python backdoor to read its
+# C2 address from a smart contract (EtherHiding). Legitimate only for servers that
+# interact with Ethereum.
+alert tls $HTTP_SERVERS any -> $EXTERNAL_NET any (msg:"WZ server TLS to public Ethereum RPC, possible EtherHiding C2 lookup"; flow:established,to_server; tls.sni; pcre:"/^(eth-mainnet\.public\.blastapi\.io|eth\.drpc\.org|eth\.merkle\.io|ethereum-rpc\.publicnode\.com|mainnet\.gateway\.tenderly\.co|rpc\.flashbots\.net|rpc\.mevblocker\.io)$/i"; classtype:trojan-activity; sid:1427493; rev:1;)
+
+# PowerShell reverse shell: command output followed by the "PS <path>> " prompt sent by
+# the server to the attacker.
+alert tcp $HTTP_SERVERS any -> $EXTERNAL_NET any (msg:"WZ PowerShell reverse shell prompt sent by server"; flow:established,to_server; content:"PS "; pcre:"/PS [A-Za-z]:\\[^\r\n]{0,260}> $/"; classtype:trojan-activity; sid:1427494; rev:1;)

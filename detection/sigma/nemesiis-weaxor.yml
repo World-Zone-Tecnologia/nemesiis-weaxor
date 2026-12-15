@@ -1,0 +1,337 @@
+title: NemesIIS CVE-2026-142748 Exploit Request in IIS Log
+id: 7462e279-d002-4913-8331-5a2cfc50bcfd
+status: experimental
+description: IIS request with a "/.../" path segment, used both by exploits that traverse into a page under Windows\WinSxS (aspnet_webadmin default.aspx and other carriers) and by fingerprint probes such as /nxx/.../nx142748.aspx, or a request that carries the VB.NET payload markers used by NemesIIS exploits. A 200 response on such a request means the payload compiled and ran, except on sites that rewrite every URL to a fixed page (single-page applications).
+references:
+    - https://www.vulncheck.com/blog/cve-2026-142748-nemesiis
+    - https://huntress.com/blog/nemesiis-exploitation-iis-aspnet
+author: World Zone
+date: 2026-12-11
+tags:
+    - attack.initial-access
+    - attack.t1190
+    - cve.2026-142748
+logsource:
+    category: webserver
+detection:
+    selection_traversal:
+        cs-uri-stem|contains: '/.../'
+    selection_payload:
+        cs-uri-stem|contains:
+            - '#If+P=0'
+            - '#Const+P=1'
+            - 'Sub+R(__ctrl)'
+    condition: 1 of selection_*
+falsepositives:
+    - Authorized vulnerability scanners
+level: high
+---
+title: NemesIIS Tooling User-Agent
+id: 65f365a7-58bd-48fa-b88e-4d058c791dec
+status: experimental
+description: User-Agent strings of NemesIIS exploitation and scanning tools observed in December 2026.
+author: World Zone
+date: 2026-12-11
+tags:
+    - attack.reconnaissance
+    - attack.t1595.002
+    - cve.2026-142748
+logsource:
+    category: webserver
+detection:
+    selection:
+        cs-user-agent|contains:
+            - 'nemesiis'
+            - 'vulnreview-cve-2026-142748'
+    condition: selection
+falsepositives:
+    - Authorized vulnerability scanners
+level: medium
+---
+title: IIS Worker Process Spawns Shell or Recon Tool
+id: 5ec2166a-e5de-43d7-a3bf-19fe22d0f82b
+status: experimental
+description: w3wp.exe starting a command interpreter or a reconnaissance or download tool, the post-exploitation pattern of NemesIIS payloads (Process.Start, WScript.Shell).
+author: World Zone
+date: 2026-12-11
+tags:
+    - attack.execution
+    - attack.t1059.001
+    - attack.t1059.003
+    - attack.persistence
+    - attack.t1505.003
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_parent:
+        ParentImage|endswith: '\w3wp.exe'
+    selection_child:
+        Image|endswith:
+            - '\cmd.exe'
+            - '\powershell.exe'
+            - '\pwsh.exe'
+            - '\mshta.exe'
+            - '\nltest.exe'
+            - '\whoami.exe'
+            - '\certutil.exe'
+            - '\bitsadmin.exe'
+            - '\systeminfo.exe'
+            - '\net.exe'
+            - '\net1.exe'
+            - '\netstat.exe'
+            - '\ipconfig.exe'
+            - '\tasklist.exe'
+    condition: selection_parent and selection_child
+falsepositives:
+    - Applications that legitimately shell out from IIS (iisnode, report generators). Baseline per site before alerting
+level: high
+---
+title: Weaxor Encryptor Masquerading as svchost in System32
+id: 309597ca-c921-4f49-919b-f29551d19b8e
+status: experimental
+description: Process image named svchost.<random>.exe in System32, the name used by the Weaxor encryptor deployed through NemesIIS.
+author: World Zone
+date: 2026-12-11
+tags:
+    - attack.stealth
+    - attack.t1036.005
+    - attack.impact
+    - attack.t1486
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        Image|re: '(?i)\\Windows\\System32\\svchost\.[a-z0-9]{3,10}\.exe$'
+    condition: selection
+falsepositives:
+    - Unknown
+level: critical
+---
+title: Power Plan Changed by Masqueraded svchost
+id: 9715c74e-0706-4d0b-85f9-b659238a0752
+status: experimental
+description: UserModePowerService event 12 where the process changing the power scheme is a svchost.<random>.exe, observed seconds before the Weaxor encryption started.
+author: World Zone
+date: 2026-12-11
+tags:
+    - attack.impact
+    - attack.t1486
+logsource:
+    product: windows
+    service: system
+detection:
+    selection:
+        Provider_Name: 'Microsoft-Windows-UserModePowerService'
+        EventID: 12
+        ProcessPath|re: '(?i)\\svchost\.[a-z0-9]{3,10}\.exe$'
+    condition: selection
+falsepositives:
+    - Unknown
+level: critical
+---
+title: Mass Clearing of Windows Event Logs
+id: 66d6cb86-c8ca-4c97-be0d-a2611de567da
+status: experimental
+description: Event 104 (log cleared) for many channels in a short window. The Weaxor encryptor cleared over a thousand channels in about 35 seconds.
+author: World Zone
+date: 2026-12-11
+tags:
+    - attack.defense-impairment
+    - attack.t1685.005
+logsource:
+    product: windows
+    service: system
+detection:
+    selection:
+        EventID: 104
+    condition: selection
+falsepositives:
+    - Administrative log maintenance scripts
+level: high
+---
+title: Mass Clearing of Windows Event Logs Correlation
+id: fe5729b4-e0f9-4d0e-a289-e9b28df094c7
+status: experimental
+description: More than 20 log-cleared events on the same host within one minute.
+author: World Zone
+date: 2026-12-11
+correlation:
+    type: event_count
+    rules:
+        - 66d6cb86-c8ca-4c97-be0d-a2611de567da
+    group-by:
+        - Computer
+    timespan: 1m
+    condition:
+        gt: 20
+level: critical
+---
+title: NemesIIS Mining Kit Defender Exclusion and Staging
+id: cffb5465-6c51-47cc-b466-a1ca09257891
+status: experimental
+description: Defender exclusion for C:\ProgramData\netsrv or a PowerShell copy running from C:\ProgramData, both used by the XMRig kit installed through NemesIIS.
+author: World Zone
+date: 2026-12-11
+tags:
+    - attack.defense-impairment
+    - attack.t1685
+    - attack.impact
+    - attack.t1496
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_exclusion:
+        CommandLine|contains|all:
+            - 'Add-MpPreference'
+            - 'ProgramData\netsrv'
+    selection_staging:
+        Image|endswith:
+            - '\ProgramData\pwsh.exe'
+            - '\ProgramData\netsrv\netsvc.exe'
+    condition: 1 of selection_*
+falsepositives:
+    - Unknown
+level: high
+---
+title: Weaxor Ransom Note or Encrypted File Created
+id: c13ce175-a9d0-4f0d-a6b6-dd59cbcbdf14
+status: experimental
+description: Creation of the Weaxor ransom note or of files with the .rox extension.
+author: World Zone
+date: 2026-12-11
+tags:
+    - attack.impact
+    - attack.t1486
+logsource:
+    category: file_event
+    product: windows
+detection:
+    selection_note:
+        TargetFilename|endswith: '\RECOVERY INFORMATION.txt'
+    selection_ext:
+        TargetFilename|endswith: '.rox'
+    condition: 1 of selection_*
+falsepositives:
+    - Unknown
+level: critical
+---
+title: NemesIIS CVE-2026-142748 Exploit Request Answered 200 or 500
+id: 2e181b40-0ea1-4ef3-92ce-1901a017a807
+name: nemesiis_exploit_answered
+status: experimental
+description: NemesIIS exploit request ("/.../" path segment) that the server answered with 200 or 500. A 200 means the payload compiled and ran, except on sites that rewrite every URL to a fixed page. A 500 can also follow execution, as in the analysed case, where a webshell was written by a request answered 500. Used as the first step of the correlation rules below.
+author: World Zone
+date: 2026-12-12
+tags:
+    - attack.initial-access
+    - attack.t1190
+    - cve.2026-142748
+logsource:
+    category: webserver
+detection:
+    selection:
+        cs-uri-stem|contains: '/.../'
+        sc-status:
+            - 200
+            - 500
+    condition: selection
+falsepositives:
+    - Authorized vulnerability scanners
+level: high
+---
+title: Script Interpreter or ProgramData Binary Opens Outbound Connection
+id: 1f5ac170-87e2-4f34-8a69-5c445c54a85a
+name: interpreter_outbound_connection
+status: experimental
+description: Outbound network connection from PowerShell, Python, cmd or a binary under ProgramData or Windows\Temp. On a web server this matches the second stages seen after NemesIIS exploitation (download cradles, the Python backdoor, the XMRig kit, the reverse shell). Noisy on its own; meant for the correlation below.
+author: World Zone
+date: 2026-12-12
+tags:
+    - attack.command-and-control
+    - attack.t1105
+    - attack.t1071
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection_image:
+        - Image|endswith:
+              - '\powershell.exe'
+              - '\pwsh.exe'
+              - '\python.exe'
+              - '\pythonw.exe'
+              - '\cmd.exe'
+        - Image|startswith:
+              - 'C:\ProgramData\'
+              - 'C:\Windows\Temp\'
+    selection_direction:
+        Initiated: 'true'
+    filter_private:
+        DestinationIp|cidr:
+            - '10.0.0.0/8'
+            - '172.16.0.0/12'
+            - '192.168.0.0/16'
+            - '127.0.0.0/8'
+    condition: all of selection_* and not filter_private
+falsepositives:
+    - Management agents and update tools installed under ProgramData
+level: low
+---
+title: NemesIIS Exploit Followed by Child Process of w3wp
+id: 584af31c-9486-4bed-822e-48fb1b4e1de0
+status: experimental
+description: An exploit request answered 200 or 500 followed, on the same server within 10 minutes, by w3wp.exe starting a shell or a reconnaissance tool. Confirms execution. Map the host field of both log sources to the same value (for IIS logs, s-computername or the collector host name).
+author: World Zone
+date: 2026-12-12
+correlation:
+    type: temporal_ordered
+    rules:
+        - nemesiis_exploit_answered
+        - 5ec2166a-e5de-43d7-a3bf-19fe22d0f82b
+    group-by:
+        - host
+    aliases:
+        host:
+            nemesiis_exploit_answered: s-computername
+            5ec2166a-e5de-43d7-a3bf-19fe22d0f82b: Computer
+    timespan: 10m
+level: critical
+---
+title: NemesIIS Exploit Followed by Outbound Connection of a Second Stage
+id: ec42caf4-3ec9-4da2-b5dd-479e01e1d992
+status: experimental
+description: An exploit request answered 200 or 500 followed, on the same server within 30 minutes, by an outbound connection from a script interpreter or from a binary under ProgramData or Windows\Temp. In the analysed case the PowerShell download cradles, the XMRig kit, the Python backdoor and the PowerShell reverse shell connected out from these processes. The Weaxor implant ran inside w3wp.exe and is outside this correlation.
+author: World Zone
+date: 2026-12-12
+correlation:
+    type: temporal_ordered
+    rules:
+        - nemesiis_exploit_answered
+        - interpreter_outbound_connection
+    group-by:
+        - host
+    aliases:
+        host:
+            nemesiis_exploit_answered: s-computername
+            interpreter_outbound_connection: Computer
+    timespan: 30m
+level: critical
+---
+title: Mass Log Clearing Followed by Weaxor Ransom Note
+id: a456d1dc-929d-404f-ae4d-595b3818a41b
+status: experimental
+description: A burst of cleared event logs followed, on the same host within 15 minutes, by the Weaxor ransom note or .rox files. In the analysed case the encryptor cleared the logs and started encrypting in the same second.
+author: World Zone
+date: 2026-12-12
+correlation:
+    type: temporal_ordered
+    rules:
+        - fe5729b4-e0f9-4d0e-a289-e9b28df094c7
+        - c13ce175-a9d0-4f0d-a6b6-dd59cbcbdf14
+    group-by:
+        - Computer
+    timespan: 15m
+level: critical

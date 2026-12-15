@@ -1,0 +1,132 @@
+type,value,role,confidence,first_seen_utc,last_seen_utc,context
+ipv4-addr,42.235.135.71,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 09:32:32,2026-12-09 09:32:32,"requests=1; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/131.0.0.0+Safari/537.36"
+ipv4-addr,18.182.50.162,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 09:40:01,2026-12-09 09:40:01,requests=2; top_user_agent=-
+ipv4-addr,106.224.112.73,"NemesIIS exploitation source, code execution confirmed",high,2026-12-09 11:04:54,2026-12-09 12:05:04,Wrote VB.NET cmd webshell; ran as SYSTEM through an app pool configured as LocalSystem; requests=23; top_user_agent=nemesiis-cve-2026-142748-poc
+ipv4-addr,194.110.246.203,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 11:23:27,2026-12-09 11:45:03,requests=52; top_user_agent=nemesiis-lab-exp
+ipv4-addr,103.96.1.40,"NemesIIS exploitation source, code execution confirmed",high,2026-12-09 11:37:55,2026-12-10 13:42:53,Initial access preceding Weaxor ransomware (in-memory Assembly.Load); requests=46; top_user_agent=nemesiis-exec
+ipv4-addr,112.120.48.94,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 11:45:01,2026-12-09 13:05:03,"requests=10; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/120.0+Safari/537.36"
+ipv4-addr,14.36.168.248,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 12:12:14,2026-12-09 13:14:42,"requests=8; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/131.0.0.0+Safari/537.36"
+ipv4-addr,186.240.199.69,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 12:16:59,2026-12-09 15:20:03,requests=126; top_user_agent=nemesiis-scan
+ipv4-addr,151.247.8.139,NemesIIS exploitation attempt (payload in URL),low,2026-12-09 12:32:28,2026-12-09 12:32:30,Self-declared research canary (harmless marker probe); requests=5; top_user_agent=nemesiis-canary/0.1+(harmless+marker+probe;+security-research;++cve-2026-142748)
+ipv4-addr,36.32.112.209,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 13:20:54,2026-12-09 13:21:02,requests=4; top_user_agent=nemesiis-cve-2026-142748-poc
+ipv4-addr,141.11.146.90,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 13:28:27,2026-12-09 13:37:29,"requests=2; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/124.0.0.0+Safari/537.36"
+ipv4-addr,187.84.150.166,"NemesIIS exploitation source, code execution confirmed",high,2026-12-09 13:40:46,2026-12-09 14:30:25,requests=18; top_user_agent=powershell.exe+-NoProfile+-NonInteractive+-EncodedCommand+JABjAD0AWwBUAGUAeAB0AC4ARQBuAGMAbwBkAGkAbgBnAF0AOgA6AFUAVABGADgALgBHAGUAdABTAHQAcgBpAG4AZwAoAFsAQwBvAG4AdgBlAHIAdABdADoAOgBGAHIAbwBtAEIAYQBzAGUANgA0AFMAdAByAGkAbgBnACgAJwBkAEcARgB6AGEAMgB4AHAAYwAzAFEAPQAnACkAKQA7ACQAcwA9AE4AZQB3AC0ATwBiAGoAZQBjAHQAIABTAHkAcwB0AGUAbQAuAEQAaQBhAGcAbgBvAHMAdABpAGMAcwAuAFAAcgBvAGMAZQBzAHMAUwB0AGEAcgB0AEkAbgBmAG8AOwAkAHMALgBGAGkAbABlAE4AYQBtAGUAPQAkAGUAbgB2ADoAQwBvAG0AUwBwAGUAYwA7ACQAcwAuAEEAcgBnAHUAbQBlAG4AdABzAD0AJwAvAGQAIAAvAHMAIAAvAGMAIAAnACsAJABjADsAJABzAC4AVQBzAGUAUwBoAGUAbABsAEUAeABlAGMAdQB0AGUAPQAkAGYAYQBsAHMAZQA7ACQAcwAuAFIAZQBkAGkAcgBlAGMAdABTAHQAYQBuAGQAYQByAGQATwB1AHQAcAB1AHQAPQAkAHQAcgB1AGUAOwAkAHMALgBSAGUAZABpAHIAZQBjAHQAUwB0AGEAbgBkAGEAcgBkAEUAcgByAG8AcgA9ACQAdAByAHUAZQA7ACQAcAA9AE4AZQB3AC0ATwBiAGoAZQBjAHQAIABTAHkAcwB0AGUAbQAuAEQAaQBhAGcAbgBvAHMAdABpAGMAcwAuAFAAcgBvAGMAZQBzAHMAOwAkAHAALgBTAHQAYQByAHQASQBuAGYAbwA9ACQAcwA7AFsAdgBvAGkAZABdACQAcAAuAFMAdABhAHIAdAAoACkAOwAkAG8APQAkAHAALgBTAHQAYQBuAGQAYQByAGQATwB1AHQAcAB1AHQALgBSAGUAYQBkAFQAbwBFAG4AZABBAHMAeQBuAGMAKAApADsAJABlAD0AJABwAC4AUwB0AGEAbgBkAGEAcgBkAEUAcgByAG8AcgAuAFIAZQBhAGQAVABvAEUAbgBkAEEAcwB5AG4AYwAoACkAOwAkAHAALgBXAGEAaQB0AEYAbwByAEUAeABpAHQAKAApADsAWwBDAG8AbgBzAG8AbABlAF0AOgA6AE8AdQB0AC4AVwByAGkAdABlACgAIgBOAEUATQBFAFMASQBJAFMALQBDAE0ARAAtAEIARQBHAEkATgAtADUAOAA2ADUANQA1ADIAMABgAG4AIgApADsAWwBDAG8AbgBzAG8AbABlAF0AOgA6AE8AdQB0AC4AVwByAGkAdABlACgAJABvAC4AUgBlAHMAdQBsAHQAKQA7AFsAQwBvAG4AcwBvAGwAZQBdADoAOgBPAHUAdAAuAFcAcgBpAHQAZQAoACQAZQAuAFIAZQBzAHUAbAB0ACkAOwBbAEMAbwBuAHMAbwBsAGUAXQA6ADoATwB1AHQALgBXAHIAaQB0AGUAKAAiAGAAbgBOAEUATQBFAFMASQBJAFMALQBDAE0ARAAtAEUATgBEAC0ANQA4ADYANQA1ADUAMgAwAC0AIgArACQAcAAuAEUAeABpAHQAQwBvAGQAZQApAA==
+ipv4-addr,193.32.249.159,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 13:57:58,2026-12-09 18:48:55,"requests=4; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/131.0.0.0+Safari/537.36"
+ipv4-addr,187.84.150.68,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 14:21:04,2026-12-09 14:21:04,requests=1; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,23.81.40.18,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 14:25:22,2026-12-09 14:25:22,requests=6; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,45.205.21.196,"NemesIIS exploitation source, code execution confirmed",high,2026-12-09 14:25:28,2026-12-09 19:01:59,Reverse PowerShell shell deployment; requests=60; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,111.30.245.171,"NemesIIS exploitation source, code execution confirmed",high,2026-12-09 14:52:26,2026-12-09 19:33:17,Reverse PowerShell shell deployment; requests=101; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,85.121.177.122,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 14:59:20,2026-12-09 15:05:51,requests=7; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,189.24.71.227,NemesIIS fingerprint probe or scanner,low,2026-12-09 16:03:52,2026-12-09 16:06:02,requests=2; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,103.76.85.58,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 16:04:22,2026-12-09 16:04:22,"requests=21; top_user_agent=Mozilla/5.0+(Macintosh;+Intel+Mac+OS+X+10_15_6)+AppleWebKit/605.1.15+(KHTML,+like+Gecko)+Version/14.1.1+Safari/605.1.15"
+ipv4-addr,122.96.33.214,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 16:17:25,2026-12-09 17:08:54,requests=42; top_user_agent=Mozilla/5.0+(X11;+Linux+x86_64;+rv:1.9.7.20)+Gecko/+Firefox/5.0
+ipv4-addr,122.10.18.57,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 16:57:35,2026-12-09 16:57:38,requests=6; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,107.189.10.95,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 17:10:16,2026-12-09 17:10:27,requests=26; top_user_agent=nemesiis-cve-2026-142748-poc
+ipv4-addr,120.231.106.235,NemesIIS exploitation attempt (payload in URL),medium,2026-12-09 18:10:01,2026-12-09 18:10:07,requests=9; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+NemesIIS-POC
+ipv4-addr,202.79.161.61,"NemesIIS exploitation source, code execution confirmed",high,2026-12-09 20:19:11,2026-12-10 06:57:32,"requests=32; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/120.0.0.0+Safari/537.36"
+ipv4-addr,218.72.77.7,NemesIIS fingerprint probe or scanner,low,2026-12-09 23:58:54,2026-12-09 23:58:54,requests=1; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,130.94.109.54,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 00:20:03,2026-12-10 19:39:16,requests=100; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,103.207.14.245,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 01:08:57,2026-12-10 01:08:57,"requests=1; top_user_agent=Mozilla/5.0+(Macintosh,+Intel+Mac+OS+X+10_15_7)+AppleWebKit/605.1.15+(KHTML,+like+Gecko)+Version/19.0+Safari/605.1.15"
+ipv4-addr,169.150.198.69,"NemesIIS exploitation source, code execution confirmed",high,2026-12-10 02:31:25,2026-12-10 02:31:25,requests=2; top_user_agent=nemesiis-cve-2026-142748-poc
+ipv4-addr,48.102.239.2,"NemesIIS exploitation source, code execution confirmed",high,2026-12-10 04:00:03,2026-12-11 04:23:56,Deployed Python EtherHiding backdoor; TLS reconnaissance of exposed services since 2026-11-27; requests=142; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,51.158.203.95,NemesIIS fingerprint probe or scanner,low,2026-12-10 05:46:12,2026-12-10 05:46:12,requests=3; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+NemesIIS-preflight/1.0
+ipv4-addr,107.172.10.154,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 06:46:32,2026-12-10 06:48:34,requests=4; top_user_agent=Mozilla/5.0+(compatible;+MSIE+9.0;+Windows+NT+6.1;+Win64;+x64;+Trident/5.0)
+ipv4-addr,134.209.214.41,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 08:50:22,2026-12-10 08:50:50,requests=3; top_user_agent=-
+ipv4-addr,137.184.195.44,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 08:50:22,2026-12-10 08:50:50,requests=2; top_user_agent=-
+ipv4-addr,159.65.90.60,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 08:50:28,2026-12-10 08:50:50,requests=3; top_user_agent=-
+ipv4-addr,178.128.46.165,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 08:50:28,2026-12-10 08:50:50,requests=6; top_user_agent=-
+ipv4-addr,159.223.33.120,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 08:50:34,2026-12-10 08:50:34,requests=1; top_user_agent=-
+ipv4-addr,124.114.206.128,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 08:54:40,2026-12-10 08:55:57,requests=2; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,202.146.222.181,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 09:10:23,2026-12-10 17:08:16,"requests=80; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/120.0.0.0+Safari/537.36"
+ipv4-addr,149.104.83.107,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 09:14:16,2026-12-10 10:49:47,requests=34; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,45.157.16.52,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 10:03:33,2026-12-11 00:58:52,requests=4; top_user_agent=Mozilla/5.0
+ipv4-addr,2.57.122.129,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 10:49:59,2026-12-10 13:26:26,requests=17; top_user_agent=Mozilla/5.0
+ipv4-addr,3.129.60.94,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 11:14:19,2026-12-10 11:14:19,requests=1; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,192.3.255.47,"NemesIIS exploitation source, code execution confirmed",high,2026-12-10 11:37:37,2026-12-10 16:47:29,"ASP.NET machineKey and configuration file theft; requests=82; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/130.0.0.0+Safari/537.36"
+ipv4-addr,5.253.57.10,"NemesIIS exploitation source, code execution confirmed",high,2026-12-10 13:57:56,2026-12-10 13:58:25,Command execution and ASP.NET key theft; activity minutes before Weaxor encryption; requests=5; top_user_agent=curl/8.5.0
+ipv4-addr,103.36.121.196,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 14:33:52,2026-12-10 14:33:56,requests=3; top_user_agent=curl/8.5.0
+ipv4-addr,192.236.168.43,"NemesIIS exploitation source, code execution confirmed",high,2026-12-10 14:42:39,2026-12-10 16:02:25,"ASP.NET machineKey and configuration file theft; requests=80; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/130.0.0.0+Safari/537.36"
+ipv4-addr,69.67.151.204,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 14:51:03,2026-12-10 15:02:00,requests=2; top_user_agent=curl/8.5.0
+ipv4-addr,185.177.72.45,"NemesIIS exploitation source, code execution confirmed",high,2026-12-10 14:53:38,2026-12-11 13:29:23,ASP.NET machineKey and configuration file theft; requests=250; top_user_agent=-
+ipv4-addr,157.254.222.237,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 15:01:16,2026-12-10 15:45:58,requests=5; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,130.131.200.61,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 15:15:21,2026-12-10 15:15:21,requests=1; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,45.148.10.124,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 15:58:51,2026-12-10 23:27:24,requests=6; top_user_agent=fasthttp
+ipv4-addr,94.231.206.21,NemesIIS fingerprint probe or scanner,low,2026-12-10 16:27:50,2026-12-10 16:27:51,requests=2; top_user_agent=Mozilla/5.0+(X11;+Ubuntu;+Linux+x86_64;+rv:134.0)+Gecko/20100101+Firefox/134.0
+ipv4-addr,23.94.139.112,"NemesIIS exploitation source, code execution confirmed",high,2026-12-10 16:58:12,2026-12-11 09:46:58,"ASP.NET machineKey and configuration file theft; requests=42; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/130.0.0.0+Safari/537.36"
+ipv4-addr,149.102.251.98,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 17:01:19,2026-12-10 17:01:19,requests=3; top_user_agent=nemesiis-cve-2026-142748-poc
+ipv4-addr,94.231.206.117,NemesIIS fingerprint probe or scanner,low,2026-12-10 17:41:36,2026-12-10 17:41:37,requests=2; top_user_agent=Mozilla/5.0+(X11;+Ubuntu;+Linux+x86_64;+rv:134.0)+Gecko/20100101+Firefox/134.0
+ipv4-addr,180.232.236.101,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 17:54:36,2026-12-10 17:54:47,requests=9; top_user_agent=-
+ipv4-addr,138.2.82.79,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 17:54:45,2026-12-10 17:54:45,"requests=1; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/131.0.0.0+Safari/537.36"
+ipv4-addr,129.148.40.20,"NemesIIS exploitation source, code execution confirmed",high,2026-12-10 18:11:33,2026-12-11 07:16:39,Deployed XMRig mining kit; requests=103; top_user_agent=curl/8.22.0
+ipv4-addr,164.92.199.235,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 18:27:15,2026-12-10 18:27:25,requests=18; top_user_agent=Mozilla/5.0
+ipv4-addr,54.226.245.22,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 19:36:43,2026-12-10 20:19:44,requests=6; top_user_agent=fasthttp
+ipv4-addr,154.201.91.13,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 20:36:09,2026-12-11 04:34:10,requests=6; top_user_agent=nemesiis-cve-2026-142748-c/1.0
+ipv4-addr,198.23.138.212,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 21:12:47,2026-12-10 23:51:58,requests=8; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,94.231.206.118,NemesIIS fingerprint probe or scanner,low,2026-12-10 22:04:44,2026-12-11 02:59:04,requests=4; top_user_agent=Mozilla/5.0+(X11;+Ubuntu;+Linux+x86_64;+rv:134.0)+Gecko/20100101+Firefox/134.0
+ipv4-addr,20.225.51.143,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 22:06:57,2026-12-10 22:08:41,requests=213; top_user_agent=curl/8.22.0
+ipv4-addr,94.231.206.119,NemesIIS fingerprint probe or scanner,low,2026-12-10 22:21:34,2026-12-10 22:21:35,requests=2; top_user_agent=Mozilla/5.0+(X11;+Ubuntu;+Linux+x86_64;+rv:134.0)+Gecko/20100101+Firefox/134.0
+ipv4-addr,133.18.146.162,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 23:15:20,2026-12-10 23:23:45,requests=2; top_user_agent=curl/8.5.0
+ipv4-addr,188.40.68.157,NemesIIS exploitation attempt (payload in URL),medium,2026-12-10 23:37:07,2026-12-10 23:37:10,requests=7; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,2.56.122.244,"NemesIIS exploitation source, code execution confirmed",high,2026-12-10 23:51:20,2026-12-11 12:47:36,requests=77; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,95.135.181.29,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 00:27:33,2026-12-11 00:27:39,requests=11; top_user_agent=Mozilla/5.0
+ipv4-addr,65.108.82.2,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 00:54:05,2026-12-11 03:04:08,requests=322; top_user_agent=-
+ipv4-addr,104.198.170.15,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 01:05:50,2026-12-11 06:14:12,requests=6; top_user_agent=fasthttp
+ipv4-addr,165.22.54.169,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 01:14:11,2026-12-11 01:14:17,requests=4; top_user_agent=-
+ipv4-addr,85.11.167.53,NemesIIS traversal request into WinSxS,medium,2026-12-11 01:41:37,2026-12-11 05:04:10,requests=18; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,136.118.227.117,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 03:18:09,2026-12-11 03:20:47,requests=2; top_user_agent=fasthttp
+ipv4-addr,171.244.49.162,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 03:54:04,2026-12-11 04:43:24,requests=4; top_user_agent=curl/8.5.0
+ipv4-addr,138.68.97.26,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 03:54:58,2026-12-11 04:30:05,requests=2; top_user_agent=Mozilla/5.0
+ipv4-addr,34.74.131.106,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 04:17:36,2026-12-11 05:58:23,requests=8; top_user_agent=fasthttp
+ipv4-addr,34.156.195.149,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 04:26:55,2026-12-11 04:28:59,requests=2; top_user_agent=fasthttp
+ipv4-addr,157.230.20.189,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 04:37:22,2026-12-11 04:37:27,requests=18; top_user_agent=Mozilla/5.0
+ipv4-addr,2.24.107.137,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 06:58:51,2026-12-11 06:58:52,requests=12; top_user_agent=vulnreview-cve-2026-142748/1.0
+ipv4-addr,149.22.83.98,"NemesIIS exploitation source, code execution confirmed",high,2026-12-11 07:10:06,2026-12-11 07:11:02,Domain reconnaissance (nltest /domain_trusts) through the exploit; requests=309; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,43.134.227.224,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 08:09:23,2026-12-11 12:27:37,"requests=93; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/131.0.0.0+Safari/537.36"
+ipv4-addr,198.98.55.27,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 10:42:00,2026-12-11 10:42:05,requests=7; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36
+ipv4-addr,103.130.18.97,NemesIIS exploitation attempt (payload in URL),medium,2026-12-11 14:49:50,2026-12-11 14:52:13,requests=27; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)
+ipv4-addr,192.163.172.224,Weaxor operator implant C2 (TCP 36351),high,,,
+ipv4-addr,193.143.1.163,Weaxor credential and data exfiltration endpoint,high,,,Same /24 as Weaxor C2 193.143.1.139 published by Seqrite
+url,http://193.143.1.163/Ujdu8jjooue/biweax.php,Weaxor exfiltration URL (multipart/form-data POST),high,,,
+ipv4-addr,91.215.85.158,Address embedded in the Weaxor encryptor (TCP 18322),medium,,,Present in the binary; no traffic observed
+domain-name,weaxorpemwzoxg5cdvvfd77p3qczkxqii37ww4foo2n4jcft3mytbpyd.onion,Weaxor negotiation portal,high,,,
+email-addr,datahelper@cyberfear.com,Weaxor contact e-mail in ransom note,high,,,
+file:sha256,0C1ABD84493B0F6B8599C643FDFA448C3F48B50035F2DF16E09F4D1F803E39B7,"Weaxor encryptor (PE x64, 698880 bytes, dropped as System32\svchost.<5 chars>.exe)",high,,,Build may vary per victim; prefer the YARA rule
+ipv4-addr,45.86.68.64,Python backdoor download and C2,high,,,Also listed by Field Effect as NemesIIS infrastructure
+ipv4-addr,68.164.5.179,Python backdoor C2,high,,,
+file:sha256,de2282e3aa44d3876c1c242c98428bfb8c6c99d2143712afb2104621a8de1728,Python EtherHiding backdoor (C:\Windows\Temp\EdgeComponentStaging\<16 hex>.py),high,,,
+ethereum-contract,0xe2204a0869ace9db931fb79730ae9fa867a67de8,Smart contract queried for the backdoor C2 address (function selector 0x7d434425),high,,,
+ethereum-wallet,0x9273d0f83E040300d0AF2CCd6e36d80626ee844e,Wallet tied to the C2 contract,high,,,
+build-id,aa3e9988-5b7b-4f72-89ee-ae797b369ba1,Python backdoor BUILD_ID,high,,,
+ipv4-addr,180.71.194.241,Mining kit download (TCP 1999),high,,,Also listed by Field Effect as NemesIIS infrastructure
+ipv4-addr,89.180.86.231,Mining kit download (TCP 8085),high,,,
+ipv4-addr,104.243.43.115,Monero pool used by XMRig (TCP 443),high,,,
+ipv4-addr,52.128.242.90,Monero pool connection observed from XMRig (TCP 443),medium,,,
+domain-name,pool.supportxmr.com,Public Monero pool in XMRig config,low,,,Public service; block only where mining is never legitimate
+monero-wallet,8BKB5767ct7iZwGffgmB9HQAA1WtBXh2Nimgsq7vxskT5fwjbePKbbvLRYaTBTpvZRRVt4AaaxNxDZqkiCHu8cNK1pPg9jn,Monero wallet in XMRig config,high,,,
+file:sha256,5efed89da64d2a1c40cc55579241dbc9a47c59341c051557bda17a4263a1cc2d,XMRig binary (C:\ProgramData\netsrv\netsvc.exe),high,,,
+file:sha256,0d3f761873a729132988c52770e8aa379724e582bf37fc917c07e05bed1a7fa3,XMRig config.json,high,,,
+ipv4-addr,129.226.91.205,Reverse PowerShell shell listener (TCP 8081),high,,,
+file:sha256,f2069dff878057ee1df733f6372f6688a9d753ff8a6fea99ad893c7bdf1f7806,Base64 reverse shell script (C:\Windows\Temp\rb.ps1),high,,,
+file:sha256,B36A324B269F4A5CC752AD1797B276D0F56156FF832C988E8B2ECD50E531294E,"VB.NET cmd webshell (a.aspx, 266 bytes)",high,,,
+user-agent,nemesiis-scan,"NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",medium,,,
+user-agent,nemesiis-lab-exp,"NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",medium,,,
+user-agent,nemesiis-cve-2026-142748-poc,"NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",medium,,,
+user-agent,nemesiis-exec,"NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",medium,,,
+user-agent,nemesiis-check,"NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",medium,,,
+user-agent,vulnreview-cve-2026-142748/1.0,"NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",medium,,,
+user-agent,Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+NemesIIS-POC,"NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",medium,,,
+user-agent,nemesiis-privctx,"NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",medium,,,
+user-agent,nemesiis-cve-2026-142748-c/1.0,"NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",medium,,,
+user-agent,nemesiis-canary/0.1+(harmless+marker+probe;+security-research;++cve-2026-142748),"NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",medium,,,
+user-agent,nemesiis-cve-2026-142748,"NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",medium,,,
+user-agent,Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+NemesIIS-preflight/1.0,"NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",medium,,,
+file-path,C:\Windows\System32\svchost.<5 random chars>.exe,Weaxor encryptor drop path,medium,,,
+file-path,RECOVERY INFORMATION.txt,Weaxor ransom note file name,medium,,,
+file-path,*.rox,Weaxor encrypted file extension; files end with bytes 44 33 24 13,medium,,,
+file-path,C:\ProgramData\netsrv\,XMRig kit folder (excluded from Microsoft Defender),medium,,,
+file-path,C:\ProgramData\pwsh.exe,Renamed powershell.exe used by the mining kit,medium,,,
+file-path,C:\Windows\Temp\EdgeComponentStaging\,Python backdoor staging folder with embedded Python 3.11.7,medium,,,
+file-path,Startup\MicrosoftEdgeUpdate.cmd,Python backdoor persistence (Startup folder),medium,,,
+file-path,MicrosoftEdgeUpdateTask<4 hex>,Python backdoor scheduled task name (ONLOGON),medium,,,
+file-path,C:\Windows\Temp\rb.ps1,Reverse shell script path,medium,,,
+file-path,/nxx/.../nx142748.aspx,NemesIIS fingerprint probe URL,medium,,,

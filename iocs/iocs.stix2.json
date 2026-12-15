@@ -1,0 +1,3603 @@
+{
+    "type": "bundle",
+    "id": "bundle--695ec47e-6b09-41ee-b684-9a9c75f23610",
+    "objects": [
+        {
+            "type": "identity",
+            "spec_version": "2.1",
+            "id": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "World Zone",
+            "identity_class": "organization"
+        },
+        {
+            "type": "vulnerability",
+            "spec_version": "2.1",
+            "id": "vulnerability--688adef4-7a38-4867-bd72-0b6a8976e59b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "CVE-2026-142748",
+            "description": "NemesIIS: pre-authentication remote code execution in Microsoft .NET Framework ASP.NET on IIS.",
+            "external_references": [
+                {
+                    "source_name": "cve",
+                    "external_id": "CVE-2026-142748"
+                }
+            ]
+        },
+        {
+            "type": "campaign",
+            "spec_version": "2.1",
+            "id": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "NemesIIS mass exploitation, December 2026",
+            "description": "Independent actors exploiting CVE-2026-142748 against internet-facing IIS servers from 2026-12-09.",
+            "first_seen": "2026-12-09T09:32:32Z"
+        },
+        {
+            "type": "malware",
+            "spec_version": "2.1",
+            "id": "malware--97e25380-74bd-4fd7-83a8-002ef552655e",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "Weaxor",
+            "description": "Weaxor ransomware, rebrand of Mallox/TargetCompany. Encrypts to .rox, drops RECOVERY INFORMATION.txt, embeds an LSASS credential theft module and exfiltrates over HTTP.",
+            "malware_types": [
+                "ransomware"
+            ],
+            "is_family": true,
+            "aliases": [
+                "Mallox",
+                "TargetCompany"
+            ]
+        },
+        {
+            "type": "malware",
+            "spec_version": "2.1",
+            "id": "malware--a3599764-9b80-4634-b7f3-244b4a79726b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "Python EtherHiding backdoor",
+            "description": "Python backdoor that resolves its C2 from an Ethereum smart contract and executes Python code received over an AES-256-CBC channel.",
+            "malware_types": [
+                "backdoor",
+                "remote-access-trojan"
+            ],
+            "is_family": false
+        },
+        {
+            "type": "malware",
+            "spec_version": "2.1",
+            "id": "malware--b584bc55-c656-4bd2-bf09-b304803fc247",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "XMRig mining kit",
+            "description": "XMRig Monero miner deployed under C:\\ProgramData\\netsrv with a Defender exclusion.",
+            "malware_types": [
+                "resource-exploitation"
+            ],
+            "is_family": false
+        },
+        {
+            "type": "malware",
+            "spec_version": "2.1",
+            "id": "malware--ee6a9764-1dc7-4e99-9987-03c78315d1fa",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "PowerShell reverse shell (rb.ps1)",
+            "malware_types": [
+                "remote-access-trojan"
+            ],
+            "is_family": false
+        },
+        {
+            "type": "malware",
+            "spec_version": "2.1",
+            "id": "malware--64bc2249-8f53-4b42-bf89-d193c8a37234",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "VB.NET cmd webshell",
+            "malware_types": [
+                "webshell"
+            ],
+            "is_family": false
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--513be3d6-bf0c-4af0-8c28-e36c48e5ecb6",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "targets",
+            "source_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89",
+            "target_ref": "vulnerability--688adef4-7a38-4867-bd72-0b6a8976e59b"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--2b89d1fc-358a-455a-9a78-b96b55644441",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "uses",
+            "source_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89",
+            "target_ref": "malware--97e25380-74bd-4fd7-83a8-002ef552655e"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--d34ea7b3-924f-404c-9d44-f345a206dd20",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "uses",
+            "source_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89",
+            "target_ref": "malware--a3599764-9b80-4634-b7f3-244b4a79726b"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--7149b17a-944a-40dd-bc2d-6680830b0f15",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "uses",
+            "source_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89",
+            "target_ref": "malware--b584bc55-c656-4bd2-bf09-b304803fc247"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--8279c6b4-8c0d-4046-b6a7-936f1a9afafa",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "uses",
+            "source_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89",
+            "target_ref": "malware--ee6a9764-1dc7-4e99-9987-03c78315d1fa"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--63d3d091-4e23-4496-a143-dcb6af6515de",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "uses",
+            "source_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89",
+            "target_ref": "malware--64bc2249-8f53-4b42-bf89-d193c8a37234"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--e5256b70-a887-4ab8-9226-ceeeffba849f",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 42.235.135.71",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=1; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/131.0.0.0+Safari/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '42.235.135.71']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--4f8e1f4d-2394-4ba9-a6f6-9515086e24f1",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--e5256b70-a887-4ab8-9226-ceeeffba849f",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--1b227c94-76c2-4978-b3a2-ec13bfe58f7d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 18.182.50.162",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=2; top_user_agent=-",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '18.182.50.162']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--e0c9323d-ea58-4851-9d8b-2333f8ca602b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--1b227c94-76c2-4978-b3a2-ec13bfe58f7d",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--d41dbcc3-f208-417c-9f64-51cfbf8d0992",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 106.224.112.73",
+            "description": "NemesIIS exploitation source, code execution confirmed. Wrote VB.NET cmd webshell; ran as SYSTEM through an app pool configured as LocalSystem; requests=23; top_user_agent=nemesiis-cve-2026-142748-poc",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '106.224.112.73']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--1b178f35-930c-449e-95e5-633f873357e9",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--d41dbcc3-f208-417c-9f64-51cfbf8d0992",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--f6763143-5a2e-4c11-91bb-fdcccb2c3e14",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 194.110.246.203",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=52; top_user_agent=nemesiis-lab-exp",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '194.110.246.203']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--1a415764-9f09-4dfc-9685-3166c9e471bf",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--f6763143-5a2e-4c11-91bb-fdcccb2c3e14",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--d1b0975d-80cf-4cd3-8171-0f34e69f1864",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 103.96.1.40",
+            "description": "NemesIIS exploitation source, code execution confirmed. Initial access preceding Weaxor ransomware (in-memory Assembly.Load); requests=46; top_user_agent=nemesiis-exec",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '103.96.1.40']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--631ff5df-a6eb-4f9a-b87f-acf187f43f8d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--d1b0975d-80cf-4cd3-8171-0f34e69f1864",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--24e3ae39-d0af-4b51-a8e8-558ded540a79",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 112.120.48.94",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=10; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/120.0+Safari/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '112.120.48.94']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--31ff85e2-ec2a-4c2b-94c0-700a2e4595ed",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--24e3ae39-d0af-4b51-a8e8-558ded540a79",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--f358ce5f-5c02-4610-9621-17c56b2c9826",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 14.36.168.248",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=8; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/131.0.0.0+Safari/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '14.36.168.248']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--2a9e5bc1-9ab9-49ce-b062-7a03a8894f44",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--f358ce5f-5c02-4610-9621-17c56b2c9826",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--59714067-c2aa-4ba8-8bda-a96b8d12077c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 186.240.199.69",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=126; top_user_agent=nemesiis-scan",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '186.240.199.69']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--6fdfb1c6-28c0-4063-8ca3-20150aec4799",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--59714067-c2aa-4ba8-8bda-a96b8d12077c",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--7c940499-7dda-42eb-b8ce-9501cfefc53a",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 151.247.8.139",
+            "description": "NemesIIS exploitation attempt (payload in URL). Self-declared research canary (harmless marker probe); requests=5; top_user_agent=nemesiis-canary/0.1+(harmless+marker+probe;+security-research;++cve-2026-142748)",
+            "indicator_types": [
+                "anomalous-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '151.247.8.139']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 15
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--7021a377-eb37-41bc-9dd8-9876a5772b2d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--7c940499-7dda-42eb-b8ce-9501cfefc53a",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--3f7dd329-b142-436e-a6dc-28a0177c5ec7",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 36.32.112.209",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=4; top_user_agent=nemesiis-cve-2026-142748-poc",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '36.32.112.209']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--60a7386e-733b-4f03-ad5d-bdbd96bf064b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--3f7dd329-b142-436e-a6dc-28a0177c5ec7",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--b9378948-9ce2-4a2f-9633-157ab4592472",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 141.11.146.90",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=2; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/124.0.0.0+Safari/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '141.11.146.90']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--45397f54-bd72-441e-9b7c-5f1e6d7524f5",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--b9378948-9ce2-4a2f-9633-157ab4592472",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--41c7c693-5f8e-4fef-bbc7-44b72ef3e32f",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 187.84.150.166",
+            "description": "NemesIIS exploitation source, code execution confirmed. requests=18; top_user_agent=powershell.exe+-NoProfile+-NonInteractive+-EncodedCommand+JABjAD0AWwBUAGUAeAB0AC4ARQBuAGMAbwBkAGkAbgBnAF0AOgA6AFUAVABGADgALgBHAGUAdABTAHQAcgBpAG4AZwAoAFsAQwBvAG4AdgBlAHIAdABdADoAOgBGAHIAbwBtAEIAYQBzAGUANgA0AFMAdAByAGkAbgBnACgAJwBkAEcARgB6AGEAMgB4AHAAYwAzAFEAPQAnACkAKQA7ACQAcwA9AE4AZQB3AC0ATwBiAGoAZQBjAHQAIABTAHkAcwB0AGUAbQAuAEQAaQBhAGcAbgBvAHMAdABpAGMAcwAuAFAAcgBvAGMAZQBzAHMAUwB0AGEAcgB0AEkAbgBmAG8AOwAkAHMALgBGAGkAbABlAE4AYQBtAGUAPQAkAGUAbgB2ADoAQwBvAG0AUwBwAGUAYwA7ACQAcwAuAEEAcgBnAHUAbQBlAG4AdABzAD0AJwAvAGQAIAAvAHMAIAAvAGMAIAAnACsAJABjADsAJABzAC4AVQBzAGUAUwBoAGUAbABsAEUAeABlAGMAdQB0AGUAPQAkAGYAYQBsAHMAZQA7ACQAcwAuAFIAZQBkAGkAcgBlAGMAdABTAHQAYQBuAGQAYQByAGQATwB1AHQAcAB1AHQAPQAkAHQAcgB1AGUAOwAkAHMALgBSAGUAZABpAHIAZQBjAHQAUwB0AGEAbgBkAGEAcgBkAEUAcgByAG8AcgA9ACQAdAByAHUAZQA7ACQAcAA9AE4AZQB3AC0ATwBiAGoAZQBjAHQAIABTAHkAcwB0AGUAbQAuAEQAaQBhAGcAbgBvAHMAdABpAGMAcwAuAFAAcgBvAGMAZQBzAHMAOwAkAHAALgBTAHQAYQByAHQASQBuAGYAbwA9ACQAcwA7AFsAdgBvAGkAZABdACQAcAAuAFMAdABhAHIAdAAoACkAOwAkAG8APQAkAHAALgBTAHQAYQBuAGQAYQByAGQATwB1AHQAcAB1AHQALgBSAGUAYQBkAFQAbwBFAG4AZABBAHMAeQBuAGMAKAApADsAJABlAD0AJABwAC4AUwB0AGEAbgBkAGEAcgBkAEUAcgByAG8AcgAuAFIAZQBhAGQAVABvAEUAbgBkAEEAcwB5AG4AYwAoACkAOwAkAHAALgBXAGEAaQB0AEYAbwByAEUAeABpAHQAKAApADsAWwBDAG8AbgBzAG8AbABlAF0AOgA6AE8AdQB0AC4AVwByAGkAdABlACgAIgBOAEUATQBFAFMASQBJAFMALQBDAE0ARAAtAEIARQBHAEkATgAtADUAOAA2ADUANQA1ADIAMABgAG4AIgApADsAWwBDAG8AbgBzAG8AbABlAF0AOgA6AE8AdQB0AC4AVwByAGkAdABlACgAJABvAC4AUgBlAHMAdQBsAHQAKQA7AFsAQwBvAG4AcwBvAGwAZQBdADoAOgBPAHUAdAAuAFcAcgBpAHQAZQAoACQAZQAuAFIAZQBzAHUAbAB0ACkAOwBbAEMAbwBuAHMAbwBsAGUAXQA6ADoATwB1AHQALgBXAHIAaQB0AGUAKAAiAGAAbgBOAEUATQBFAFMASQBJAFMALQBDAE0ARAAtAEUATgBEAC0ANQA4ADYANQA1ADUAMgAwAC0AIgArACQAcAAuAEUAeABpAHQAQwBvAGQAZQApAA==",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '187.84.150.166']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--2c8838a3-30f8-4f6b-9714-bb34df884df3",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--41c7c693-5f8e-4fef-bbc7-44b72ef3e32f",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--950f2621-c403-4ba0-8739-00ee17c3c0ea",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 193.32.249.159",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=4; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/131.0.0.0+Safari/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '193.32.249.159']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--51371599-ec72-4d14-85d0-9348ea991cfe",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--950f2621-c403-4ba0-8739-00ee17c3c0ea",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--ed248443-cf18-44bf-8c81-904a23eded35",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 187.84.150.68",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=1; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '187.84.150.68']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--c6f01991-bc77-48c5-a663-030743be0f2b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--ed248443-cf18-44bf-8c81-904a23eded35",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--b8c0f14c-0cb9-48b9-b601-a8859ad927c2",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 23.81.40.18",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=6; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '23.81.40.18']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--1b5e6384-41e4-409d-8256-b5e79fde79a7",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--b8c0f14c-0cb9-48b9-b601-a8859ad927c2",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--2924e3b2-ff2a-4a7c-8aae-92d93a4570a8",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 45.205.21.196",
+            "description": "NemesIIS exploitation source, code execution confirmed. Reverse PowerShell shell deployment; requests=60; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '45.205.21.196']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--4a9af6d5-f3c3-490f-99da-88ab4a79fb85",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--2924e3b2-ff2a-4a7c-8aae-92d93a4570a8",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--f77558d0-184c-4608-a02f-d51c8efd6682",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 111.30.245.171",
+            "description": "NemesIIS exploitation source, code execution confirmed. Reverse PowerShell shell deployment; requests=101; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '111.30.245.171']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--dbdf80e3-fbe2-48d1-a493-44f2e548be04",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--f77558d0-184c-4608-a02f-d51c8efd6682",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--46e20dac-3bd7-4672-9b24-032c4a8f7ae3",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 85.121.177.122",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=7; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '85.121.177.122']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--aeca3b5a-7d0b-4a8f-b98b-273a6de8431f",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--46e20dac-3bd7-4672-9b24-032c4a8f7ae3",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--916d042c-0236-4816-bf07-f0b4bef994a1",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 189.24.71.227",
+            "description": "NemesIIS fingerprint probe or scanner. requests=2; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "anomalous-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '189.24.71.227']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 15
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--50d72209-5961-4545-add4-5d9b52eaf4e3",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--916d042c-0236-4816-bf07-f0b4bef994a1",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--d393759f-a11b-4bfd-93ab-734a9c6833ba",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 103.76.85.58",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=21; top_user_agent=Mozilla/5.0+(Macintosh;+Intel+Mac+OS+X+10_15_6)+AppleWebKit/605.1.15+(KHTML,+like+Gecko)+Version/14.1.1+Safari/605.1.15",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '103.76.85.58']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--2b16a0cd-bc71-479e-b97f-61b68e6148c2",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--d393759f-a11b-4bfd-93ab-734a9c6833ba",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--6b3b1f6b-9703-47ef-83ce-db562a468e5f",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 122.96.33.214",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=42; top_user_agent=Mozilla/5.0+(X11;+Linux+x86_64;+rv:1.9.7.20)+Gecko/+Firefox/5.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '122.96.33.214']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--eb078365-e419-4bd9-a91b-8a47b5d104b2",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--6b3b1f6b-9703-47ef-83ce-db562a468e5f",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--65dd55be-c2df-4ac4-9a14-ff40c163b940",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 122.10.18.57",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=6; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '122.10.18.57']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--c5363636-2203-4ee2-aaf1-8b3fe1d01c5c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--65dd55be-c2df-4ac4-9a14-ff40c163b940",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--b567c822-f00f-47ea-a625-c8cad890febd",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 107.189.10.95",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=26; top_user_agent=nemesiis-cve-2026-142748-poc",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '107.189.10.95']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--f0dea89f-c86d-4c28-8ba9-e608de6b6213",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--b567c822-f00f-47ea-a625-c8cad890febd",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--60c7086e-391a-48af-bb3e-aff9a36cf51b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 120.231.106.235",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=9; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+NemesIIS-POC",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '120.231.106.235']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--cadc2419-01df-44ab-bed9-e0c790da28f8",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--60c7086e-391a-48af-bb3e-aff9a36cf51b",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--00126068-aed7-4b15-b888-c7e68a18cd4b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 202.79.161.61",
+            "description": "NemesIIS exploitation source, code execution confirmed. requests=32; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/120.0.0.0+Safari/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '202.79.161.61']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--ec5cc14e-b061-4362-8811-34fb439714d4",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--00126068-aed7-4b15-b888-c7e68a18cd4b",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--6adf34ab-5b5f-464b-91a1-6f3682586b67",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 218.72.77.7",
+            "description": "NemesIIS fingerprint probe or scanner. requests=1; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "anomalous-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '218.72.77.7']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 15
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--1ee95101-755d-48b6-8512-bb3057e33946",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--6adf34ab-5b5f-464b-91a1-6f3682586b67",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--2f847d95-5bd3-4c71-9611-4c9472237099",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 130.94.109.54",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=100; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '130.94.109.54']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--a697db02-57fc-4929-b05f-c26cf015e5ef",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--2f847d95-5bd3-4c71-9611-4c9472237099",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--8d48e3a5-26ba-401c-ab5f-3254ae6af562",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 103.207.14.245",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=1; top_user_agent=Mozilla/5.0+(Macintosh,+Intel+Mac+OS+X+10_15_7)+AppleWebKit/605.1.15+(KHTML,+like+Gecko)+Version/19.0+Safari/605.1.15",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '103.207.14.245']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--baefb45a-539e-45e3-ad32-0a3f8d16ade8",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--8d48e3a5-26ba-401c-ab5f-3254ae6af562",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--63458d95-e8ab-476e-8750-158a11e2e884",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 169.150.198.69",
+            "description": "NemesIIS exploitation source, code execution confirmed. requests=2; top_user_agent=nemesiis-cve-2026-142748-poc",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '169.150.198.69']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--b513d561-026f-4cb0-a47d-a58ae1a48464",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--63458d95-e8ab-476e-8750-158a11e2e884",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--56321a68-45b4-452b-81b0-20dd58c204e6",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 48.102.239.2",
+            "description": "NemesIIS exploitation source, code execution confirmed. Deployed Python EtherHiding backdoor; TLS reconnaissance of exposed services since 2026-11-27; requests=142; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '48.102.239.2']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--5dd3687d-054a-4c8c-b0f3-ea50699ebce5",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--56321a68-45b4-452b-81b0-20dd58c204e6",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--0f6de001-f8f0-4a28-8790-46a8e5118741",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 51.158.203.95",
+            "description": "NemesIIS fingerprint probe or scanner. requests=3; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+NemesIIS-preflight/1.0",
+            "indicator_types": [
+                "anomalous-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '51.158.203.95']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 15
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--9e60d801-112e-4c78-a82f-23f02a28cfeb",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--0f6de001-f8f0-4a28-8790-46a8e5118741",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--8616411c-8b4b-45c0-8459-215e45b01966",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 107.172.10.154",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=4; top_user_agent=Mozilla/5.0+(compatible;+MSIE+9.0;+Windows+NT+6.1;+Win64;+x64;+Trident/5.0)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '107.172.10.154']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--485c9965-3e8f-4d39-96b8-2cdc5b1ba95d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--8616411c-8b4b-45c0-8459-215e45b01966",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--78821a8f-8909-4b89-9416-11f570e7c9aa",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 134.209.214.41",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=3; top_user_agent=-",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '134.209.214.41']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--14940daa-9f31-45da-9267-cd3c5c1ac4c1",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--78821a8f-8909-4b89-9416-11f570e7c9aa",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--e3e95798-1969-4380-89f4-75b7d0eb831b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 137.184.195.44",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=2; top_user_agent=-",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '137.184.195.44']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--38ed9892-7488-4a1d-bfdd-77333a120e2b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--e3e95798-1969-4380-89f4-75b7d0eb831b",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--8617d1e8-55b6-4b69-a245-b90a56f1043e",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 159.65.90.60",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=3; top_user_agent=-",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '159.65.90.60']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--328fa6a4-9a15-4c4b-b01e-79050be0a0ae",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--8617d1e8-55b6-4b69-a245-b90a56f1043e",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--1a0a8bee-ff2c-4a59-ac4e-1e7d4a8494d9",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 178.128.46.165",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=6; top_user_agent=-",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '178.128.46.165']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--a7e6cc2d-94b4-4b5e-a0d4-85db1736f40c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--1a0a8bee-ff2c-4a59-ac4e-1e7d4a8494d9",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--779eb94c-354a-4cfc-8fa6-1decfcf36590",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 159.223.33.120",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=1; top_user_agent=-",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '159.223.33.120']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--64d7c436-eb7d-4cbf-b4d5-22d5c260b63f",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--779eb94c-354a-4cfc-8fa6-1decfcf36590",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--d26d12a0-7a8e-483f-8572-12c8f3224e6d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 124.114.206.128",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=2; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '124.114.206.128']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--d4dab765-53a0-4676-b3dd-57914d48e80d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--d26d12a0-7a8e-483f-8572-12c8f3224e6d",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--32d58975-b99c-4905-9ddd-b481848f05a9",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 202.146.222.181",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=80; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/120.0.0.0+Safari/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '202.146.222.181']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--1a33f382-830f-42fe-9a6f-20727a498f59",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--32d58975-b99c-4905-9ddd-b481848f05a9",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--1fcac8e3-035a-40bb-8c32-bd253f05f26e",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 149.104.83.107",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=34; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '149.104.83.107']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--5ad6043e-d336-4497-9cbc-623569c547fa",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--1fcac8e3-035a-40bb-8c32-bd253f05f26e",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--47937238-0a2b-4317-9856-d86e25e51519",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 45.157.16.52",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=4; top_user_agent=Mozilla/5.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '45.157.16.52']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--96a8ff18-a7f4-423b-a10b-b6344310aa6c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--47937238-0a2b-4317-9856-d86e25e51519",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--6914bcb2-46f7-4719-89a1-96e7aa1fbf2d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 2.57.122.129",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=17; top_user_agent=Mozilla/5.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '2.57.122.129']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--fbac9614-1323-4198-9bfe-fdfaceb4d546",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--6914bcb2-46f7-4719-89a1-96e7aa1fbf2d",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--8eb0ebc2-c339-48f0-bbc4-43098ddcfdc1",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 3.129.60.94",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=1; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '3.129.60.94']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--3c82ab64-38e6-4c20-afd3-e44768e59170",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--8eb0ebc2-c339-48f0-bbc4-43098ddcfdc1",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--0c4dfb7c-32ba-4ae4-b50f-9fe40435309c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 192.3.255.47",
+            "description": "NemesIIS exploitation source, code execution confirmed. ASP.NET machineKey and configuration file theft; requests=82; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/130.0.0.0+Safari/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '192.3.255.47']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--df31418a-9442-4c41-b93f-651e86af3b04",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--0c4dfb7c-32ba-4ae4-b50f-9fe40435309c",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--7b62e06d-40ee-4fd1-9c03-8a61733fc578",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 5.253.57.10",
+            "description": "NemesIIS exploitation source, code execution confirmed. Command execution and ASP.NET key theft; activity minutes before Weaxor encryption; requests=5; top_user_agent=curl/8.5.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '5.253.57.10']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--91d21de0-5c8c-4024-b30b-15445081ce96",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--7b62e06d-40ee-4fd1-9c03-8a61733fc578",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--21725f1e-ea0a-462c-93bb-cc7ca283c229",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 103.36.121.196",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=3; top_user_agent=curl/8.5.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '103.36.121.196']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--846a109c-9370-4842-9e82-11bcd0e4eb2a",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--21725f1e-ea0a-462c-93bb-cc7ca283c229",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--5afaaf26-35c2-41e9-b1fc-f7da59d20290",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 192.236.168.43",
+            "description": "NemesIIS exploitation source, code execution confirmed. ASP.NET machineKey and configuration file theft; requests=80; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/130.0.0.0+Safari/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '192.236.168.43']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--afca1d05-60bb-499b-8021-524060e6720c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--5afaaf26-35c2-41e9-b1fc-f7da59d20290",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--71e5149d-9968-4cc2-a4f6-4a94325949d9",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 69.67.151.204",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=2; top_user_agent=curl/8.5.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '69.67.151.204']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--93565967-f612-4c62-af4a-43fe122fa0b5",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--71e5149d-9968-4cc2-a4f6-4a94325949d9",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--9a55455c-a103-483d-b05f-2cc83ac9728d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 185.177.72.45",
+            "description": "NemesIIS exploitation source, code execution confirmed. ASP.NET machineKey and configuration file theft; requests=250; top_user_agent=-",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '185.177.72.45']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--94ce4111-c0c9-4916-b18d-0d9893908b3a",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--9a55455c-a103-483d-b05f-2cc83ac9728d",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--9f86d23e-b24f-4478-a420-e8a5af6afa26",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 157.254.222.237",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=5; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '157.254.222.237']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--e3422848-dcdd-4997-9db4-d6fecd8dd561",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--9f86d23e-b24f-4478-a420-e8a5af6afa26",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--f026c4ff-c54f-4c44-8dc2-73754d43f9b4",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 130.131.200.61",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=1; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '130.131.200.61']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--2731c30f-46ba-4447-8433-d05496968c0e",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--f026c4ff-c54f-4c44-8dc2-73754d43f9b4",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--30f175c4-04cc-4d0a-b247-fbaf158e0b5d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 45.148.10.124",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=6; top_user_agent=fasthttp",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '45.148.10.124']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--dd383274-7c37-4805-b048-117ea0bd3bc2",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--30f175c4-04cc-4d0a-b247-fbaf158e0b5d",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--c9043e51-dce1-407c-b422-57436661af5c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 94.231.206.21",
+            "description": "NemesIIS fingerprint probe or scanner. requests=2; top_user_agent=Mozilla/5.0+(X11;+Ubuntu;+Linux+x86_64;+rv:134.0)+Gecko/20100101+Firefox/134.0",
+            "indicator_types": [
+                "anomalous-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '94.231.206.21']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 15
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--c340db84-a0fe-402e-9a4d-788a10ca908c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--c9043e51-dce1-407c-b422-57436661af5c",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--e70dcaef-1b27-4543-a0d2-611db2e95f17",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 23.94.139.112",
+            "description": "NemesIIS exploitation source, code execution confirmed. ASP.NET machineKey and configuration file theft; requests=42; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/130.0.0.0+Safari/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '23.94.139.112']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--85f4f5a4-0775-4033-bd28-fb5503dc7cdc",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--e70dcaef-1b27-4543-a0d2-611db2e95f17",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--6e392c46-30e8-493a-8634-793076c78cf0",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 149.102.251.98",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=3; top_user_agent=nemesiis-cve-2026-142748-poc",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '149.102.251.98']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--457f7613-f153-41fd-afb3-df72fe3b43b1",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--6e392c46-30e8-493a-8634-793076c78cf0",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--b6928d0d-b1f0-4d2f-bead-279dd338363d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 94.231.206.117",
+            "description": "NemesIIS fingerprint probe or scanner. requests=2; top_user_agent=Mozilla/5.0+(X11;+Ubuntu;+Linux+x86_64;+rv:134.0)+Gecko/20100101+Firefox/134.0",
+            "indicator_types": [
+                "anomalous-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '94.231.206.117']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 15
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--d73a313c-20c8-4bf9-8c2f-a4b7b82c1eeb",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--b6928d0d-b1f0-4d2f-bead-279dd338363d",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--f1519724-c310-4a35-97db-1a129fde3b0c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 180.232.236.101",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=9; top_user_agent=-",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '180.232.236.101']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--f4e5b625-f476-4fc0-944f-5acb1ea70986",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--f1519724-c310-4a35-97db-1a129fde3b0c",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--4d6be856-ca2e-4f91-a670-53bb49434161",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 138.2.82.79",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=1; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/131.0.0.0+Safari/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '138.2.82.79']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--9b6b9b77-158c-455b-aebf-abda1394f10d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--4d6be856-ca2e-4f91-a670-53bb49434161",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--7aef5800-43d5-4fe6-9490-7377754e28be",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 129.148.40.20",
+            "description": "NemesIIS exploitation source, code execution confirmed. Deployed XMRig mining kit; requests=103; top_user_agent=curl/8.22.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '129.148.40.20']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--275e1ce3-8c95-4190-8b3b-8620894368a0",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--7aef5800-43d5-4fe6-9490-7377754e28be",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--ac81be09-95d8-43c9-8d94-05b15d45c2c4",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 164.92.199.235",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=18; top_user_agent=Mozilla/5.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '164.92.199.235']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--f13fc2d9-6a70-420f-a628-128dadeb3362",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--ac81be09-95d8-43c9-8d94-05b15d45c2c4",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--8ee43079-dc8e-4d98-8e94-790cae94e78b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 54.226.245.22",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=6; top_user_agent=fasthttp",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '54.226.245.22']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--29e24691-6a2e-486b-82fc-8fd95c3e33a9",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--8ee43079-dc8e-4d98-8e94-790cae94e78b",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--25e43f96-3e55-490f-9c10-e3c48bcd4ffb",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 154.201.91.13",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=6; top_user_agent=nemesiis-cve-2026-142748-c/1.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '154.201.91.13']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--af881db3-0c25-47fd-9ed2-8974129d1a08",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--25e43f96-3e55-490f-9c10-e3c48bcd4ffb",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--03f81740-be9f-42c5-87be-b300e88270b0",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 198.23.138.212",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=8; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '198.23.138.212']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--3ee3f5c0-618d-419c-92ee-ffac299dd72d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--03f81740-be9f-42c5-87be-b300e88270b0",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--2c869583-ea72-4319-ac3e-82daa46b9342",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 94.231.206.118",
+            "description": "NemesIIS fingerprint probe or scanner. requests=4; top_user_agent=Mozilla/5.0+(X11;+Ubuntu;+Linux+x86_64;+rv:134.0)+Gecko/20100101+Firefox/134.0",
+            "indicator_types": [
+                "anomalous-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '94.231.206.118']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 15
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--94b7178f-11bb-47f0-b3a4-6c51823f41c4",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--2c869583-ea72-4319-ac3e-82daa46b9342",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--32f50021-55fb-4932-b8f8-9278bb08ad27",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 20.225.51.143",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=213; top_user_agent=curl/8.22.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '20.225.51.143']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--b9fb8cd2-d9f9-49fd-bb55-5127d915e0d0",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--32f50021-55fb-4932-b8f8-9278bb08ad27",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--007d0a3a-b01f-40f8-9c73-256dcaeaa9e3",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 94.231.206.119",
+            "description": "NemesIIS fingerprint probe or scanner. requests=2; top_user_agent=Mozilla/5.0+(X11;+Ubuntu;+Linux+x86_64;+rv:134.0)+Gecko/20100101+Firefox/134.0",
+            "indicator_types": [
+                "anomalous-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '94.231.206.119']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 15
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--a4a867de-69c6-45ae-b6da-6be43cd06398",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--007d0a3a-b01f-40f8-9c73-256dcaeaa9e3",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--b12d2381-a917-464f-b30d-0ed01d41feb9",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 133.18.146.162",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=2; top_user_agent=curl/8.5.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '133.18.146.162']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--1ed561b5-1229-4392-9444-7a53fc05305c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--b12d2381-a917-464f-b30d-0ed01d41feb9",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--bf9f01d7-31f5-42f9-bbe2-50c043c5eeae",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 188.40.68.157",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=7; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '188.40.68.157']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--2dfa6351-f620-43e6-b6d6-84382c730caa",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--bf9f01d7-31f5-42f9-bbe2-50c043c5eeae",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--797afd0e-17b4-4005-a457-878fc45ca045",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 2.56.122.244",
+            "description": "NemesIIS exploitation source, code execution confirmed. requests=77; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '2.56.122.244']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--e6eb9b76-de74-434c-b83e-b9f7fe120a13",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--797afd0e-17b4-4005-a457-878fc45ca045",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--196dfcd1-63e7-4ee7-b12e-bc0af629c4b0",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 95.135.181.29",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=11; top_user_agent=Mozilla/5.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '95.135.181.29']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--8853d83e-02af-49f8-b1ea-bb79358fec29",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--196dfcd1-63e7-4ee7-b12e-bc0af629c4b0",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--07afdd28-5c74-4d29-8f01-ff618b05cccc",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 65.108.82.2",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=322; top_user_agent=-",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '65.108.82.2']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--b659c06e-d791-4a74-ae9e-fc33a8cd33ad",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--07afdd28-5c74-4d29-8f01-ff618b05cccc",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--879312d6-3134-47c1-827e-cde0d2bb3718",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 104.198.170.15",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=6; top_user_agent=fasthttp",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '104.198.170.15']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--51a0eeca-33ae-4ed0-b32e-3806789decbb",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--879312d6-3134-47c1-827e-cde0d2bb3718",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--1151091f-d9d5-4b22-a352-ce7179cd1532",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 165.22.54.169",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=4; top_user_agent=-",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '165.22.54.169']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--5fc99c16-054c-4ea6-9606-8b2658b6136f",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--1151091f-d9d5-4b22-a352-ce7179cd1532",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--c42c3adc-706f-4f9c-9f6c-a0c48d4b4e8c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 85.11.167.53",
+            "description": "NemesIIS traversal request into WinSxS. requests=18; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '85.11.167.53']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--5f4e8611-b582-4d53-9415-41a25155a6ab",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--c42c3adc-706f-4f9c-9f6c-a0c48d4b4e8c",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--983933fe-e6fe-4ce8-ae97-5304ae18ea0d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 136.118.227.117",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=2; top_user_agent=fasthttp",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '136.118.227.117']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--d7d18308-1d6a-4d50-9af5-01205b54d816",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--983933fe-e6fe-4ce8-ae97-5304ae18ea0d",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--58a130c0-cc86-451f-b036-a63a030abd74",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 171.244.49.162",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=4; top_user_agent=curl/8.5.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '171.244.49.162']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--25a6bf22-0df7-4424-98d4-eb8305f4692a",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--58a130c0-cc86-451f-b036-a63a030abd74",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--54c39382-a19c-4ee1-9b51-bf8e8efed726",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 138.68.97.26",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=2; top_user_agent=Mozilla/5.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '138.68.97.26']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--2bec7dbe-38e5-4715-acb4-fcabe4202b1b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--54c39382-a19c-4ee1-9b51-bf8e8efed726",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--efb69a62-ec17-4637-92c9-8eed5c12c264",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 34.74.131.106",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=8; top_user_agent=fasthttp",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '34.74.131.106']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--95c52c17-e037-4d33-acc1-b6db5a1ae1fe",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--efb69a62-ec17-4637-92c9-8eed5c12c264",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--bce84b5d-6a6b-4e08-9182-0e5e24481807",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 34.156.195.149",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=2; top_user_agent=fasthttp",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '34.156.195.149']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--4730ac7a-48f4-4106-95bc-dc27e4fb23bb",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--bce84b5d-6a6b-4e08-9182-0e5e24481807",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--e3149480-90a4-471c-8590-842521086b4d",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 157.230.20.189",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=18; top_user_agent=Mozilla/5.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '157.230.20.189']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--9f2ea038-4dbb-491c-b5e8-af821df3ca69",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--e3149480-90a4-471c-8590-842521086b4d",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--3f634001-a629-4c0b-82b6-83a31bf7320e",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 2.24.107.137",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=12; top_user_agent=vulnreview-cve-2026-142748/1.0",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '2.24.107.137']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--6405755a-1cf0-45f7-974c-e3ea549a4cb8",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--3f634001-a629-4c0b-82b6-83a31bf7320e",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--a87078b1-33b3-46e6-a86f-201e8318e015",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 149.22.83.98",
+            "description": "NemesIIS exploitation source, code execution confirmed. Domain reconnaissance (nltest /domain_trusts) through the exploit; requests=309; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '149.22.83.98']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--df18669f-f851-4a1f-88de-9563d6f79483",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--a87078b1-33b3-46e6-a86f-201e8318e015",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--6986e4ea-c373-48e0-9765-b74ecc230de1",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 43.134.227.224",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=93; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/131.0.0.0+Safari/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '43.134.227.224']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--f706f034-a403-4871-9c85-17ee67946141",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--6986e4ea-c373-48e0-9765-b74ecc230de1",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--f459eea8-2139-40e3-be31-a81def701e99",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 198.98.55.27",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=7; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '198.98.55.27']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--083f67cf-4b0f-4491-801c-b9429ad351f7",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--f459eea8-2139-40e3-be31-a81def701e99",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--99242849-a10e-47f1-960f-b919a249c378",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 103.130.18.97",
+            "description": "NemesIIS exploitation attempt (payload in URL). requests=27; top_user_agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '103.130.18.97']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--a00c2060-dc00-4f77-958e-556fa693b251",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--99242849-a10e-47f1-960f-b919a249c378",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--b6ca43ed-65ff-48d8-8629-e9b4d881b3d1",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 192.163.172.224",
+            "description": "Weaxor operator implant C2 (TCP 36351)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '192.163.172.224']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--77f16272-765b-4984-8412-8aa8ef86ca27",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--b6ca43ed-65ff-48d8-8629-e9b4d881b3d1",
+            "target_ref": "malware--97e25380-74bd-4fd7-83a8-002ef552655e"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--37c59743-b70c-4f57-b8ed-10c4fbf95f8c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 193.143.1.163",
+            "description": "Weaxor credential and data exfiltration endpoint. Same /24 as Weaxor C2 193.143.1.139 published by Seqrite",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '193.143.1.163']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--92b9d0e4-c9df-4e8f-8285-391c0de6e557",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--37c59743-b70c-4f57-b8ed-10c4fbf95f8c",
+            "target_ref": "malware--97e25380-74bd-4fd7-83a8-002ef552655e"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--41e3c83b-6980-484e-9dd7-3a39ebbc35b3",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "url http://193.143.1.163/Ujdu8jjooue/biweax.php",
+            "description": "Weaxor exfiltration URL (multipart/form-data POST)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'http://193.143.1.163/Ujdu8jjooue/biweax.php']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--9c706518-b9a4-49db-b50b-f71e8bcc1f13",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--41e3c83b-6980-484e-9dd7-3a39ebbc35b3",
+            "target_ref": "malware--97e25380-74bd-4fd7-83a8-002ef552655e"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--7a55566c-d2e6-4ed9-bef4-7c6fee1ef614",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 91.215.85.158",
+            "description": "Address embedded in the Weaxor encryptor (TCP 18322). Present in the binary; no traffic observed",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '91.215.85.158']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--7e851213-d987-4d31-8507-36db048f4cd3",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--7a55566c-d2e6-4ed9-bef4-7c6fee1ef614",
+            "target_ref": "malware--97e25380-74bd-4fd7-83a8-002ef552655e"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--c0523880-265a-4dd1-9b7f-f19be0071bb0",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "domain-name weaxorpemwzoxg5cdvvfd77p3qczkxqii37ww4foo2n4jcft3mytbpyd.onion",
+            "description": "Weaxor negotiation portal",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[domain-name:value = 'weaxorpemwzoxg5cdvvfd77p3qczkxqii37ww4foo2n4jcft3mytbpyd.onion']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--5aaa02cc-a5be-435a-a924-342629f3d0ed",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--c0523880-265a-4dd1-9b7f-f19be0071bb0",
+            "target_ref": "malware--97e25380-74bd-4fd7-83a8-002ef552655e"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--020d59a5-69e2-4d4a-9d5c-5a494b830d04",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "email-addr datahelper@cyberfear.com",
+            "description": "Weaxor contact e-mail in ransom note",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[email-addr:value = 'datahelper@cyberfear.com']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--f4c13097-4c3c-43d5-b438-78a2fc8c7c59",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--020d59a5-69e2-4d4a-9d5c-5a494b830d04",
+            "target_ref": "malware--97e25380-74bd-4fd7-83a8-002ef552655e"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--ce594639-09f0-4b2f-8ce1-1edc066a900b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "file:sha256 0C1ABD84493B0F6B8599C643FDFA448C3F48B50035F2DF16E09F4D1F803E39B7",
+            "description": "Weaxor encryptor (PE x64, 698880 bytes, dropped as System32\\svchost.<5 chars>.exe). Build may vary per victim; prefer the YARA rule",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[file:hashes.'SHA-256' = '0C1ABD84493B0F6B8599C643FDFA448C3F48B50035F2DF16E09F4D1F803E39B7']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--8adb6b40-3285-4668-946e-d0cba2e6e812",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--ce594639-09f0-4b2f-8ce1-1edc066a900b",
+            "target_ref": "malware--97e25380-74bd-4fd7-83a8-002ef552655e"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--3ff66340-efb2-494f-bd54-2f74e4072d11",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 45.86.68.64",
+            "description": "Python backdoor download and C2. Also listed by Field Effect as NemesIIS infrastructure",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '45.86.68.64']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--b8bd319e-8096-4e76-b7d5-95ea256dedfb",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--3ff66340-efb2-494f-bd54-2f74e4072d11",
+            "target_ref": "malware--a3599764-9b80-4634-b7f3-244b4a79726b"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--91ebb8d9-291e-4f2c-9421-f387366df33f",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 68.164.5.179",
+            "description": "Python backdoor C2",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '68.164.5.179']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--eec0acae-25d1-479d-866f-d75989e19f6f",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--91ebb8d9-291e-4f2c-9421-f387366df33f",
+            "target_ref": "malware--a3599764-9b80-4634-b7f3-244b4a79726b"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--e2942240-5490-4649-923c-5c6f62a24598",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "file:sha256 de2282e3aa44d3876c1c242c98428bfb8c6c99d2143712afb2104621a8de1728",
+            "description": "Python EtherHiding backdoor (C:\\Windows\\Temp\\EdgeComponentStaging\\<16 hex>.py)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[file:hashes.'SHA-256' = 'de2282e3aa44d3876c1c242c98428bfb8c6c99d2143712afb2104621a8de1728']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--a66fd62b-bc58-4a35-8806-48686516abab",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--e2942240-5490-4649-923c-5c6f62a24598",
+            "target_ref": "malware--a3599764-9b80-4634-b7f3-244b4a79726b"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--017513f6-1f2f-4657-8828-8a55f1586118",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 180.71.194.241",
+            "description": "Mining kit download (TCP 1999). Also listed by Field Effect as NemesIIS infrastructure",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '180.71.194.241']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--04fee7ef-429b-411a-b73d-1d477db35833",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--017513f6-1f2f-4657-8828-8a55f1586118",
+            "target_ref": "malware--b584bc55-c656-4bd2-bf09-b304803fc247"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--77e955e7-2f9e-4a86-bdb1-c248ad1f838c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 89.180.86.231",
+            "description": "Mining kit download (TCP 8085)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '89.180.86.231']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--65fc3130-581c-491e-b331-0f54e193fc45",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--77e955e7-2f9e-4a86-bdb1-c248ad1f838c",
+            "target_ref": "malware--b584bc55-c656-4bd2-bf09-b304803fc247"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--71365087-c4a4-4ce8-bd12-c01321f83ff7",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 104.243.43.115",
+            "description": "Monero pool used by XMRig (TCP 443)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '104.243.43.115']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--53518853-defa-4cb4-9ada-6c7f197d3d1c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--71365087-c4a4-4ce8-bd12-c01321f83ff7",
+            "target_ref": "malware--b584bc55-c656-4bd2-bf09-b304803fc247"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--7f522d13-6f5c-4244-ba73-39add189e443",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 52.128.242.90",
+            "description": "Monero pool connection observed from XMRig (TCP 443)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '52.128.242.90']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--54d3070b-398c-46ee-ad9c-7641c42ed1e2",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--7f522d13-6f5c-4244-ba73-39add189e443",
+            "target_ref": "malware--b584bc55-c656-4bd2-bf09-b304803fc247"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--c6183f3f-02bc-440d-ba1b-103ca0851208",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "domain-name pool.supportxmr.com",
+            "description": "Public Monero pool in XMRig config. Public service; block only where mining is never legitimate",
+            "indicator_types": [
+                "anomalous-activity"
+            ],
+            "pattern": "[domain-name:value = 'pool.supportxmr.com']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 15
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--9491e107-e508-43de-bd8b-7d6fa486ebb7",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--c6183f3f-02bc-440d-ba1b-103ca0851208",
+            "target_ref": "malware--b584bc55-c656-4bd2-bf09-b304803fc247"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--406a2cf9-c745-45d1-a2ee-6b14fda07a2a",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "file:sha256 5efed89da64d2a1c40cc55579241dbc9a47c59341c051557bda17a4263a1cc2d",
+            "description": "XMRig binary (C:\\ProgramData\\netsrv\\netsvc.exe)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[file:hashes.'SHA-256' = '5efed89da64d2a1c40cc55579241dbc9a47c59341c051557bda17a4263a1cc2d']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--7f6da509-5dd6-47ed-8acf-bda1261a3cc6",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--406a2cf9-c745-45d1-a2ee-6b14fda07a2a",
+            "target_ref": "malware--b584bc55-c656-4bd2-bf09-b304803fc247"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--3b219221-df1c-45a1-906e-60507e9c005f",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "file:sha256 0d3f761873a729132988c52770e8aa379724e582bf37fc917c07e05bed1a7fa3",
+            "description": "XMRig config.json",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[file:hashes.'SHA-256' = '0d3f761873a729132988c52770e8aa379724e582bf37fc917c07e05bed1a7fa3']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--fae7c705-a869-4e58-b145-3e08bb8b1a18",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--3b219221-df1c-45a1-906e-60507e9c005f",
+            "target_ref": "malware--b584bc55-c656-4bd2-bf09-b304803fc247"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--923c357e-452b-4f01-bfd5-2d240b0e6b57",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "ipv4-addr 129.226.91.205",
+            "description": "Reverse PowerShell shell listener (TCP 8081)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '129.226.91.205']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--22cc6875-9e10-4f58-9d35-7a2ef8665735",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--923c357e-452b-4f01-bfd5-2d240b0e6b57",
+            "target_ref": "malware--ee6a9764-1dc7-4e99-9987-03c78315d1fa"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--e9bc028d-5762-4884-93fe-cb25dfc332d9",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "file:sha256 f2069dff878057ee1df733f6372f6688a9d753ff8a6fea99ad893c7bdf1f7806",
+            "description": "Base64 reverse shell script (C:\\Windows\\Temp\\rb.ps1)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[file:hashes.'SHA-256' = 'f2069dff878057ee1df733f6372f6688a9d753ff8a6fea99ad893c7bdf1f7806']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--05cce80b-9310-4932-86d7-d8b18df26038",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--e9bc028d-5762-4884-93fe-cb25dfc332d9",
+            "target_ref": "malware--ee6a9764-1dc7-4e99-9987-03c78315d1fa"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--b1f2f29b-4fce-4ca5-80bd-40018563d9a5",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "file:sha256 B36A324B269F4A5CC752AD1797B276D0F56156FF832C988E8B2ECD50E531294E",
+            "description": "VB.NET cmd webshell (a.aspx, 266 bytes)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[file:hashes.'SHA-256' = 'B36A324B269F4A5CC752AD1797B276D0F56156FF832C988E8B2ECD50E531294E']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 85
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--ed8f574e-6692-4e26-bfdc-79645ecf856c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--b1f2f29b-4fce-4ca5-80bd-40018563d9a5",
+            "target_ref": "malware--64bc2249-8f53-4b42-bf89-d193c8a37234"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--a0e20bc2-3802-4f07-9788-ac9b38a91ddd",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "user-agent nemesiis-scan",
+            "description": "NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'nemesiis-scan']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--65ec5a0d-85db-450e-9eb3-6ca29581e3dd",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--a0e20bc2-3802-4f07-9788-ac9b38a91ddd",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--16c354d8-0307-492f-afbc-a5c06de6d02b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "user-agent nemesiis-lab-exp",
+            "description": "NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'nemesiis-lab-exp']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--15204bdc-4e1d-4f0b-bebc-5c358245004e",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--16c354d8-0307-492f-afbc-a5c06de6d02b",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--a18acfbf-fd9a-4482-9302-8aad7db5b71e",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "user-agent nemesiis-cve-2026-142748-poc",
+            "description": "NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'nemesiis-cve-2026-142748-poc']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--618a3604-df71-45ec-9fca-1ca3327695b3",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--a18acfbf-fd9a-4482-9302-8aad7db5b71e",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--3a352ea8-413c-4fb4-a66a-65f02c7936e9",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "user-agent nemesiis-exec",
+            "description": "NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'nemesiis-exec']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--6f5447b0-18a2-4f44-add2-2ef6f73b3b9a",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--3a352ea8-413c-4fb4-a66a-65f02c7936e9",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--a25d422e-6e27-481c-b3ce-6f519373964c",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "user-agent nemesiis-check",
+            "description": "NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'nemesiis-check']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--c2c0a11b-348d-400c-9f9b-bdeb10871868",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--a25d422e-6e27-481c-b3ce-6f519373964c",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--1e52c623-14d3-4eac-a158-a0ac45c98b63",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "user-agent vulnreview-cve-2026-142748/1.0",
+            "description": "NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'vulnreview-cve-2026-142748/1.0']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--5f6a444f-4852-4780-98f2-0e264d8d2149",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--1e52c623-14d3-4eac-a158-a0ac45c98b63",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--d7c36daf-330f-4eae-b933-4cb3d54cbba8",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) NemesIIS-POC",
+            "description": "NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) NemesIIS-POC']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--c5fb520a-23fc-4d20-b106-aa013a3df90f",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--d7c36daf-330f-4eae-b933-4cb3d54cbba8",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--502c98fd-db76-478f-a9fa-0fb032e49d21",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "user-agent nemesiis-privctx",
+            "description": "NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'nemesiis-privctx']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--39e05cee-9321-413f-8fc2-c102dff12c64",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--502c98fd-db76-478f-a9fa-0fb032e49d21",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--983529cd-0617-47f1-af35-4b408a217ee7",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "user-agent nemesiis-cve-2026-142748-c/1.0",
+            "description": "NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'nemesiis-cve-2026-142748-c/1.0']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--9bfca715-d9a4-4e91-b7bb-8f733d3fd33b",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--983529cd-0617-47f1-af35-4b408a217ee7",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--7270dff3-d349-447f-b83f-e5d95b325a66",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "user-agent nemesiis-canary/0.1 (harmless marker probe; security-research;  cve-2026-142748)",
+            "description": "NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'nemesiis-canary/0.1 (harmless marker probe; security-research;  cve-2026-142748)']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--efe7fba1-82fc-4213-b2bb-82af30aa9034",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--7270dff3-d349-447f-b83f-e5d95b325a66",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--55c4c43a-b62f-4ecf-bddb-9e15e4a7a9cf",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "user-agent nemesiis-cve-2026-142748",
+            "description": "NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'nemesiis-cve-2026-142748']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--735db18a-03d3-4aa0-b914-55ec3593927f",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--55c4c43a-b62f-4ecf-bddb-9e15e4a7a9cf",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--630af550-b527-43c6-bdc5-d1cd6f59ac19",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) NemesIIS-preflight/1.0",
+            "description": "NemesIIS tooling User-Agent (IIS log encoding, '+' = space)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) NemesIIS-preflight/1.0']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--7ec18f50-c67d-493d-9e89-7de9e1352582",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--630af550-b527-43c6-bdc5-d1cd6f59ac19",
+            "target_ref": "campaign--3e617303-1973-40fa-bddf-13b69c2acf89"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--1cd9f7de-8435-4cb0-9282-6ba74e1ac8b8",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "name": "file-path RECOVERY INFORMATION.txt",
+            "description": "Weaxor ransom note file name",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[file:name = 'RECOVERY INFORMATION.txt']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-09T00:00:00Z",
+            "confidence": 50
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--c0c747e2-c6a1-405c-bcf5-ce3404b0879e",
+            "created_by_ref": "identity--1e20d3e5-8b97-4bb3-8cfd-ce9c9952f995",
+            "created": "2026-12-12T00:00:00.000Z",
+            "modified": "2026-12-12T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--1cd9f7de-8435-4cb0-9282-6ba74e1ac8b8",
+            "target_ref": "malware--97e25380-74bd-4fd7-83a8-002ef552655e"
+        }
+    ]
+}
